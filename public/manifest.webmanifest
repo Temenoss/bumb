@@ -1,0 +1,26 @@
+{
+  "name": "bumb — Savoir si c'est bon pour vous et bébé",
+  "short_name": "bumb",
+  "description": "Scannez un produit alimentaire pour savoir immédiatement s'il est sûr, à modérer ou interdit pendant la grossesse.",
+  "start_url": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FFFFFF",
+  "theme_color": "#7D9980",
+  "lang": "fr",
+  "categories": ["health", "medical", "food", "lifestyle"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

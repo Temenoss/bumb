@@ -1,0 +1,18 @@
+{
+  "name": "bumb",
+  "version": "1.0.0",
+  "private": true,
+  "description": "bumb — Scanner alimentaire pour femmes enceintes (PWA évolutive vers Play Store & App Store via Capacitor)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  },
+  "dependencies": {
+    "html5-qrcode": "^2.3.8"
+  },
+  "devDependencies": {
+    "vite": "^6.2.0"
+  }
+}
