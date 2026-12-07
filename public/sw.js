@@ -1,11 +1,12 @@
-const CACHE_NAME = 'bumb-pwa-v1';
+const CACHE_NAME = 'bumb-pwa-v2';
 const APP_SHELL = [
   './',
   './index.html',
-  './manifest.webmanifest',
+  './manifest.webmanifest?v=2',
   './bumb-logo-transparent.png',
-  './icons/icon-192.png',
-  './icons/icon-512.png'
+  './icons/icon-192.png?v=2',
+  './icons/icon-512.png?v=2',
+  './icons/icon-512-maskable.png?v=2'
 ];
 
 self.addEventListener('install', (event) => {
